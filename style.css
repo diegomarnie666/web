@@ -1,0 +1,262 @@
+@font-face {
+    font-family: "ShipporiMincho";
+    src: url(media/fonts/ShipporiMincho-Bold.ttf) format('truetype');
+}
+@font-face {
+    font-family: SpaceMono;
+    src: url(media/fonts/SpaceMono-Regular.ttf) format('truetype');
+}
+
+body {
+    background-color: #a8453c;
+    font-family: "SpaceMono";
+    margin: 0;
+    font-size: 16px;
+    background-image: url(media/wave.jpg);
+    background-size: 100%;
+    background-attachment: fixed;
+    background-position: bottom;
+}
+header {
+    margin: 0px;
+}
+main {
+    margin: 0 1% 1% 1%;
+    font-size: 1em;
+    float: left;
+    width: 77%;
+}
+.navegation {
+    float: left;
+    width: 20%;
+    box-sizing: border-box;
+    height: 100%;
+    margin: 0 auto 0 auto;
+    background-color: #26608f;
+    border: 3px inset #202020;
+    padding: 10px;
+    border-radius: 10px 0 10px 0;
+    z-index: 1;
+    right: 15px;
+    font-family: "SpaceMono";
+    box-shadow: 5px 7px 20px #202020;
+}
+footer, aside {
+    clear: both;
+    background: linear-gradient(#26608f 80%, rgb(34, 71, 112));
+    font-family: "SpaceMono";
+    color: #aaaaaa;
+    margin: 30px 0 0 0;
+    margin-top: 30px;
+    padding: 10px;
+    padding-left: 20px;
+    border-top: 0px;
+    font-size: 1em;
+    box-shadow: 0px 7px 10px #202020 inset;
+}
+aside {
+    margin: 10px 0;
+    box-shadow: 0px -7px 10px #202020 outset, 0px 7px 10px #202020 outset;
+    padding: 15px;
+}
+.identificator {
+    text-align: left;
+    display: flex;
+    justify-content: space-between;
+}
+.buttonidentificator {
+    margin: 0;
+    right: 0;
+}
+h2 {
+    font-family: "ShipporiMincho";
+    font-style: italic;
+    font-weight: bold;
+    box-shadow: 5px 7px 20px #202020;
+    margin: 0;
+    margin-top: 30px;
+    padding: 5px;
+    background-color: #0b2a42;
+    border: 2px solid #aaaaaa;
+    color: #aaaaaa;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+section h3 {
+    margin-top: 30px;
+    padding: 5px;
+    margin-bottom: 0px;
+    font-family: "ShipporiMincho";
+    font-style: italic;
+    font-weight: 800;
+    line-height: 25px;
+    box-shadow: 5px 7px 20px #202020;
+    background-color: #0b2a42;
+    border: 2px solid #aaaaaa;
+    color: #aaaaaa;
+    clear: both;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+.title2 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-family: "ShipporiMincho";
+    font-style: italic;
+    font-weight: 800;
+    line-height: 25px;
+    color: #aaaaaa;
+}
+.tablebox {
+    background-color: #26608f;
+    padding: 5px 20px 20px 20px;
+    border: ridge #aaaaaa 10px;
+    width: 500px;
+    margin: 30px auto;
+    box-shadow: 5px 5px 50px #202020;
+}
+.table {
+    background-color: #635d5d;
+    font-size: 1em;
+    text-align: justify;
+    box-shadow: 5px 5px 2px #202020;
+}
+#title {
+    background-color: #635d5d;
+    color: #aaaaaa;
+    padding: 10px;
+    margin: 15px;
+    border: 10px ridge #aaaaaa;
+    font-style: italic;
+    font-size: 2.5em;
+    line-height: 75px;
+    text-align: center;
+    font-family: "ShipporiMincho";
+    text-shadow: 6px 6px 1px #202020;
+    line-height: 60px;
+    box-shadow: 20px 7px 20px #202020;
+}
+.imgbox, .imgbox2, .imgbox3 {
+    background-color: #635d5d;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 20px;
+    margin: 5px 0;
+    border: 5px double #aaaaaa;
+    color: #aaaaaa;
+    text-align: center;
+    letter-spacing: -1px;
+    box-shadow: 5px 5px 20px #202020;
+    display: inline-block;
+}
+.imgboxinside {
+    background-color: #635d5d;
+    width: fit-content;
+    box-sizing: content-box;
+    padding: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+    border: 5px double #aaaaaa;
+    color: #aaaaaa;
+    text-align: center;
+    letter-spacing: -1px;
+    box-shadow: 5px 5px 20px #202020;
+    float: left;
+}
+
+.imgbox2 {
+    width: fit-content;
+    height: 10%;
+    display: inline-block;
+}
+.imgbox3 {
+    box-sizing: border-box;
+    width: 200px;
+    margin: auto;
+    height: 250px;
+}
+.imgdiv {
+    width: fit-content;
+    margin: 10px auto;
+}
+.img {
+    box-sizing: border-box;
+    padding: 5px;
+}
+.tabletitle {
+    font-size: 1.5em;
+    padding-bottom: 5px;
+    line-height: 2em;
+    letter-spacing: -1px;
+    word-spacing: -5px;
+}
+.form {
+    border: 10px dashed #aaaaaa;
+    background-color: #26608f;
+    padding: 20px;
+    font-size: 1em;
+    box-shadow: 0px 0px 50px #202020;
+    margin: 20px 0;
+}
+.question {
+    padding: 10px;
+    margin: 5px;
+    line-height: 80%;
+}
+a {
+    color: #202020;
+}
+a:hover {
+    color: #a8453c;
+}
+.paragraph {
+    padding: 10px;
+    background-color: #aaaaaa;
+    border: solid #635d5d 2px;
+    box-shadow: 5px 7px 20px #202020;
+    margin: 0;
+    list-style-position: inside;
+    line-height: 20px;
+    text-align: justify;
+    height: 100%;
+}
+.footerseparator {
+    width: 100%;
+    height: 30px;
+    clear: both;
+}
+.paragraphsimple {
+    padding: 10px;
+    margin: 0;
+    padding: 0;
+}
+.boxseparator {
+    clear: both;
+}
+textarea, select, button, input {
+    margin-top: 10px;
+    background-color: #635d5d;
+    font-family: "SpaceMono";
+    border-radius: 10px;
+    border: 3px inset #aaaaaa;
+    font-size: 13px;
+    box-shadow: 1px 1px 2px inset #202020;
+}
+button {
+    box-shadow: 2px 2px 2px #202020;
+}
+#points {
+    width: 20%;
+    font-style: italic;
+    text-align: center;
+    padding: 20px;
+    margin: 10px auto 0 auto;
+    background-color: #635d5d;
+    font-family: "SpaceMono";
+    border-radius: 10px;
+    border: 3px inset #aaaaaa;
+    font-size: 13px;
+    box-shadow: 1px 1px 2px inset #202020;
+}

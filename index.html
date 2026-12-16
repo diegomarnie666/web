@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Una página para alojar resumidamente la historia de Japón, sus más importantes periodos y sus pesonajes más importantes.">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <script type="text/JavaScript" src="code.js"></script>
+    <title>HISTORIA DE JAPÓN: INTRODUCCIÓN</title>
+</head>
+<body>
+    <header>
+        <h1 id="title" name="title">HISTORIA DE JAPÓN: INTRODUCCIÓN<br>日本史: 前置き</h1>
+    </header>
+    <aside>
+        <div class="identificator">
+            <div class="user">Aún no hay nombre de usuario</div>
+            <button class="buttonidentificator" type="button" onclick="givename()" >Identifícate</button>
+        </div>
+        <hr style="border: 1px solid;">
+        <div class="year"></div>
+    </aside>
+    <main>
+        <section id="section1">
+            <article id="article1">
+                <h2 style="margin-top: 0;">Un vistazo a la historia de Japón</h2>
+                <p class="paragraph">Existen numerosas fases en el desarrollo de la península japonesa a lo largo de la Historia: <strong>Prehistoria, Época Antigua, Epóca Medieval, Época Premoderna y Época Moderna.</strong> En esta página vamos a ver diversas curiosidades y elementos famosos de Japón antes de entrar en cada era con mayor detalle.</p>
+            </article>
+            <article id="article2">
+                <h3 class="title">Cómo se nombra el paso del tiempo en Japón</h3>
+                <p class="paragraph">Antes que nada, es importante saber que en Japón los años se nombran en función del <strong>emperador</strong> que esté reinando en ese momento: así, este año 2026 se trata del <em>año 8 de la era Reiwa</em>. La era Reiwa empezó en 2019, cuando empezó a reinar el emperador Naruhito.</p>
+            </article>
+            <article id="article3">
+                <h3 class="title">Eras de Japón moderno</h3>
+                <div class="paragraph">
+                    <ol class="paragraphsimple">
+                        <li>Era Meiji (1868-1912)</li>
+                        <li>Era Taishô (1912-1926)</li>
+                        <li>Era Shôwa (1926-1989)</li>
+                        <li>Era Heisei (1989-2019)</li>
+                        <li>Era Reiwa (2019-)</li>
+                    </ol>
+                    <div class="imgdiv">
+                        <figure class="imgbox2">
+                            <img src="media/reiwa.svg" alt="Reiwa" width="100" class="img">
+                            <figcaption>Periodo Reiwa en japonés</figcaption>
+                        </figure>
+                        <figure class="imgbox2">
+                            <img src="media/meiji.webp" alt="Meiji" height="75" class="img">
+                            <figcaption>Periodo Meiji en japonés</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </article>
+            <article id="article4">
+                <h3>Otros periodos famosos de la historia de Japón</h3>
+                <dl class="paragraph">
+                    <dt>Periodo Edo</dt>
+                    <dd>La era más conocida de Japón, debido a su representación en diversos medios de entretenimiento, como películas o videojuegos. Es el periodo de los samuráis, los ninjas y los shogunatos, donde existía una gran diferencia de clases y tensiones políticas en la opresión del gobierno Tokugawa.</dd>
+                    <dt>Periodo Heian</dt>
+                    <dd>Época conocida por la aparición del budismo en las islas de Japón, así como por el desarrollo del arte, como la poesía o la literatura. También fue el alzamiento de los samuráis como clase social más poderosa.</dd>
+                    <dt>Era Shôwa</dt>
+                    <dd>Recordada por ser el periodo en el que se encontraba Japón en la Segunda Guerra Mundial, gobernada por el emperador Hirohito. La potencia se enfrentó a China, la URSS y, las confrontaciones más recordadas, EE.UU.</dd>
+                </dl>
+            </article>
+            <article id="article5">
+                <h3>Algunos shôgunes famosos de Japón</h3>
+                <ul class="paragraph">
+                    <li>Tokugawa Ieyasu</li>
+                    <li>Nobunaga Oda</li>
+                    <li>Totoyomi Hideyoshi</li>
+                    <li>Minamoto no Yoritomo</li>
+                    <li>Ashikaga Takauji</li>
+                </ul>
+            </article>
+            <article id="article6">
+                <h3>Periodos históricos de Japón</h3>
+                <div class="paragraph">
+                    <div class="tablebox">
+                        <table border="1" class="table">
+                            <caption class="tabletitle">Periodos históricos de Japón</caption>
+                            <thead>
+                                <tr>
+                                    <th>ERA</th>
+                                    <th>Periodo</th>
+                                    <th>Duración</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td rowspan="4">PREHISTORIA</td>
+                                    <td>Paleolítico</td><td>50000/35000 - 13000/9500 a.C.</td>
+                                    <tr><td>Jômon</td><td>13000/9500 - 2500 a.C.</td></tr>
+                                    <tr><td>Yayoi</td><td>500 a.C - 300</td></tr>
+                                    <tr><td>Kofun</td><td>300 - 710</td></tr>
+                                </tr>
+                                <tr>
+                                    <td rowspan="2">ANTIGUA</td>
+                                    <td>Nara</td><td>710 - 794</td>
+                                    <tr><td>Heian</td><td>794 - 1185</td></tr>
+                                </tr>
+                                <tr>
+                                    <td rowspan="2">MEDIEVAL</td>
+                                    <td>Kamamura</td><td>1185 - 1392</td>
+                                    <tr><td>Muromachi</td><td>1392 - 1573</td></tr>
+                                </tr>
+                                <tr>
+                                    <td rowspan="2">PREMODERNA</td>
+                                    <td>Azuchi-Momoyama</td><td>1573 - 1600</td>
+                                    <tr><td>Edo</td><td>1600 - 1868</td></tr>
+                                </tr>
+                                <tr>
+                                    <td rowspan="5">MODERNA</td>
+                                    <td>Meiji</td><td>1868 - 1912</td>
+                                    <tr><td>Taishô</td><td>1912 - 1926</td></tr>
+                                    <tr><td>Shôwa</td><td>1926 - 1989</td></tr>
+                                    <tr><td>Heisei</td><td>1989 - 2019</td></tr>
+                                    <tr><td>Reiwa</td><td>2019 -</td></tr>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </article>
+        </section>
+        <section id="section2">
+            <article id="article7">
+                <h2>El Periodo Edo</h2>
+                <p class="paragraph">El periodo Edo fue una de las épocas más importantes de Japón, siendo la más reconocida
+                mundialmente por su aparición en diversas formas de entretenimiento como libros, películas, videojuegos, series,
+                etc. Veamos cómo era esta etapa.</p>
+            </article>
+            <article id="article8">
+                <h3>Samuráis</h3>
+                <div class="paragraph">
+                    <figure class="imgboxinside" style=>
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/Uesugi_Kagekatsu_Portrait_Yonezawa_City_Uesugi_Museum_cropped.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original" alt="Ilustración de samurái" width="350px" class="img">
+                        <figcaption>Ilustración de un samurái</figcaption>
+                    </figure>
+                    <p class="paragraphsimple">El samurái ejerce la figura de guerrero en Japón. Su figura se origina en el siglo X,
+                        siendo principalmente luchadores arqueros o a caballo. Alcanzaron gran importancia durante el periodo de
+                        Guerra Civil conocido como Periodo Sengoku, en los siglos XV y XVI. Su consolidación y formalización surgió
+                        por parte de Hideyoshi Totoyomi, importante shôgun en el Periodo Azuchi-Momoyama (1568-1600). Así, estos
+                        soldados eran entrenados en las técnicas de la katana, que ya solían utilizar, la nanigata (una lanza) y los
+                        arcabuces, que serían el primer tipo de arma de fuego introducida en Japón en este periodo y se convertiría
+                        en una herramienta muy importante. Tras la Restauración Meiji en el siglo XIX, donde Japón se modernizó,
+                        esta clase social acabó desapareciendo por completo.</p>
+                    <div class="boxseparator"></div>
+                    <figure class="imgbox">
+                        <audio src="media/samurai_audio.mp3" alt="Documental samurái" controls type="audio/mp3" muted
+                            class="img"></audio>
+                        <figcaption>Pódcast acerca de los samuráis</figcaption>
+                    </figure>
+                </div>
+            </article>
+            <article id="article9">
+                <h3>Batalla de Sekigahara</h3>
+                <div class="paragraph">
+                    <p class="paragraphsimple">Esta es una importante batalla librada en el año 1600, donde se enfrentaron las dos principales
+                        potencias militares de Japón para recibir todo el territorio nipón de manos de los líderes militares Oda Nobunaga y Totoyomi Hideyoshi: por
+                        una parte, la facción de Totoyomi Hidetori, el hijo de Hideyoshi; por
+                        otra parte, Tokugawa Ieyasu, el cual era un importante señór feudal o daimyô. La batalla concluyó con la
+                        victoria de Tokugawa Ieyasu, el cual estableció el conocido shôgunato Tokugawa, que duró más de 250 años y sería
+                        el último shogunato de Japón.</p>
+                    <figure class="imgbox">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/9/9f/Sekigaharascreen.jpg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original"
+                            alt="Batalla de Sekigahara" width="75%" class="img">
+                        <figcaption>Ilustración de la Batalla de Sekigahara</figcaption>
+                    </figure>
+                    <figure class="imgbox">
+                        <video src="media/samurai.mp4" alt="Recreación ejército samurái" type="video/mp4" controls muted loop autoplay width="75%" class="img"></video>
+                        <figcaption>Recreación de un ejército samurái en la película "El Último Samurái"</figcaption>
+                    </figure>
+                </div>
+            </article>
+            <article id="article10">
+                <h3>Después de Sekigahara</h3>
+                <div class="paragraph">
+                    <p class="paragraphsimple">
+                        Tras el establecimiento del Shogunato Tokugawa, se dio una nueva etapa de esplendor en Japón marcada por el confinamiento y el aislamiento. El gobierno contaba con divisiones nacionales y regionales separadas, con una importante jerarquía feudal y burocracia. Los cristianos comenzaron a verse como una amenaza a la estabilidad del país y fueron perseguidos. La población creció, creando un sistema de cuatro clases: samuráis, artesanos, comerciantes y campesinos. Las personas no tenían derechos individuales, y como la entidad legal más pequeña era la familia, el honor de la misma cobró gran importancia. Finalmente, aumentaron también los ingresos económicos a través de una fuerte urbanización. <br>
+                        Finalmente, la presión estadounidense y otros factores provocaron el declive del shogunato y la apertura de Japón al resto del mundo en 1868.
+                    </p>
+                    <figure class="imgbox">
+                        <video src="media/edo.mp4" alt="Recreación periodo Edo" type="video/mp4" controls muted loop autoplay class="img" width="100%"></video>
+                        <figcaption>Recreación de una ciudad en el periodo Edo</figcaption>
+                    </figure>
+                </div>
+            </article>
+        </section>
+    </main>
+    <nav class="navegation">
+        <div class="navdiv">
+        <h3 class="title2">Navegación</h4>
+            <ol>
+                <li><a href="#article1">Periodos importantes de la historia de Japón</a></li>
+                <li><a href="#article2">Cómo se nombra el paso del tiempo en Japón</a></li>
+                <li><a href="#article3">Eras de Japón moderno</a></li>
+                <li><a href="#article4">Otros periodos famosos de la historia de Japón</a></li>
+                <li><a href="#article5">Algunos shôgunes famosos de Japón</a></li>
+                <li><a href="#article6">Periodos históricos de Japón</a></li>
+                <li><a href="#article7">El Periodo Edo</a></li>
+                <li><a href="#article8">Samuráis</a></li>
+                <li><a href="#article9">Batalla de Sekigahara</a></li>
+                <li><a href="#article10">Después de Sekigahara</a></li>
+            </ol>
+        </div>
+    </nav>
+    <div class="footerseparator"></div>
+    <footer>
+        <nav>
+            <h3 class="title2">Bibliografía</h3>
+            <div>
+                Todas las imágenes se han extraído de la página web Wikimedia Commons. El clip de los samuráis pertenece a la película "El Último Samurái (2003)". El vídeo del periodo Edo ha sido extraído de la web iStock y no contiene derechos de autor.
+            </div>
+            <h3 class="title2">Enlaces externos</h3>
+            <div>
+                <a href="https://es.wikipedia.org/wiki/Historia_de_Jap%C3%B3n" target="_blank" rel="noopener noreferrer">Historia de Japón (Wikipedia)</a><br>
+                <a href="https://es.wikipedia.org/wiki/Per%C3%ADodo_Edo" target="_blank" rel="noopener noreferrer">Periodo Edo (Wikipedia)</a><br>
+                <a href="https://es.wikipedia.org/wiki/Anexo:Per%C3%ADodos_de_Jap%C3%B3n" target="_blank" rel="noopener noreferrer">Cronología de Japón (Wikipedia)</a><br>
+            </div>
+            <h3 class="title2">Enlaces internos</h3>
+            <div>
+                <a href="index2.html">Historia cronológica de Japón</a><br>
+                <a href="test.html">Haz un pequeño test de conocimientos aquí</a>
+            </div>
+            <div>
+                <p>Envía un mail con tus dudas a: <a href="mailto:diego.marnie@educa.jcyl.es">diego.marnie@educa.jcyl.es</a></p>
+            </div>
+        </nav>
+    </footer>
+</body>
+</html>

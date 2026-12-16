@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Página con test para hacer una prueba de conocimientos de la historia de Japón">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <script src="code.js" type="text/JavaScript"></script>
+    <title>QUIZ</title>
+</head>
+<body>
+    <header>
+        <h1 id="title" name="title">TEST DE CONOCIMIENTOS DE LA HISTORIA DE JAPÓN<br>クイズ</h1>
+    </header>
+    <aside>
+        <div class="identificator">
+            <div class="user">Aún no hay nombre de usuario</div>
+            <button class="buttonidentificator" type="button" onclick="givename()" >Identifícate</button>
+        </div>
+        <hr style="border: 1px solid;">
+        <div class="year"></div>
+    </aside>
+    <main id="testmain">
+        <section>
+            <article>
+                <div class="paragraph">
+                    <figure class="imgboxinside">
+                        <img src="media/katana.jpg" alt="Unificación de Japón" width="100%" class="img">
+                        <figcaption>Katana (espada japonesa)</figcaption>
+                    </figure>
+                    <p class="paragraphsimple">
+                        ¡Comprueba lo que has aprendido con este test de conocimientos de la historia de Japón!
+                    </p>
+                    <div class="boxseparator"></div>
+                </div>
+            </article>
+            <article>
+                <form action="#" method="#" class="form">
+                    <div id="part1">
+                        <h4 class="title2" style="margin-top: 0;">Preguntas</h4>
+                        <div>
+                            <label for="pregunta1" class="question">1. ¿En qué año se acabó el shôgunato Tokugawa?</label>
+                            <select name="pregunta1" id="pregunta1" required>
+                                <option value="">Selecciona una opción: </option>
+                                <option value="1987">1987</option>
+                                <option value="1868">1868</option>
+                                <option value="1788">1788</option>
+                            </select>
+                        </div>
+                        <div>
+                            <p class="question">2. ¿Cuáles fueron los tres unificadores de Japón?</p>
+                            <input type="checkbox" id="tokugawaieyasu" name="pregunta2" value="tokugawaieyasu">
+                            <label for="tokugawaieyasu">Tokugawa Ieyasu</label><br>
+                            <input type="checkbox" id="hidetoshitotoyomi" name="pregunta2" value="hidetoshitotoyomi">
+                            <label for="hidetoshitotoyomi">Hidetoshi Totoyomi</label><br>
+                            <input type="checkbox" id="tokugawaienobu" name="pregunta2" value="tokugawaienobu">
+                            <label for="tokugawaienobu">Tokugawa Ienobu</label><br>
+                            <input type="checkbox" id="ashikagayoshinori" name="pregunta2" value="ashikagayoshinori">
+                            <label for="ashikagayoshinori">Ashikaga Yoshinori</label><br>
+                            <input type="checkbox" id="nobunagaoda" name="pregunta2" value="nobunagaoda">
+                            <label for="nobunagaoda">Oda Nobunaga</label><br>
+                        </div>
+                        <br>
+                        <div>
+                            <label for="pregunta3" class="question">3. ¿Quiénes fueron los samuráis y cuáles fueron sus características principales?</label>
+                            <textarea name="pregunta3" id="pregunta3" rows="3" cols="50" placeholder="Escribe tu respuesta: "></textarea>
+                        </div>
+                        <br>
+                        <div>
+                            <p class="question">4. ¿En qué periodo se introdujo el budismo en Japón?</p>
+                            <input type="radio" id="yayoi" name="pregunta4" value="yayoi">
+                            <label for="yayoi">Periodo Yayoi</label>
+                            <input type="radio" id="asuka" name="pregunta4" value="asuka">
+                            <label for="asuka">Periodo Asuka</label>
+                            <input type="radio" id="jomon" name="pregunta4" value="yomon">
+                            <label for="jomon">Periodo Jômon</label>
+                        </div>
+                        <br>
+                        <div>
+                            <label for="pregunta1" class="question">5. ¿En qué era Japón atravesó la Segunda Guerra Mundial?</label>
+                            <select name="pregunta5" id="pregunta5" required>
+                                <option value="">Selecciona una opción: </option>
+                                <option value="meiji">Era Meiji</option>
+                                <option value="taisho">Era Taishô</option>
+                                <option value="showa">Era Shôwa</option>
+                                <option value="heisei">Era Heisei</option>
+                                <option value="reiwa">Era Reiwa</option>
+                            </select>
+                        </div>
+                        <br>
+                        <div>
+                            <p class="question">6. ¿Cómo se llama la histórica clase guerrera de la sociedad japonesa?</p>
+                            <input type="radio" id="daimyo" name="pregunta6" value="daimyo">
+                            <label for="daimyo">Daimyô</label>
+                            <input type="radio" id="shogun" name="pregunta6" value="shogun">
+                            <label for="shogun">Shôgun</label>
+                            <input type="radio" id="ronin" name="pregunta6" value="ronin">
+                            <label for="ronin">Ronin</label>
+                            <input type="radio" id="samurai" name="pregunta6" value="samurai">
+                            <label for="samurai">Samurai</label>
+                        </div>
+                    </div>
+                    <br>
+                    <hr style="border: 1px solid;">
+                    <br>
+                    <div id="part2">
+                        <h4 class="title2" style="margin-top: 0;">Datos</h4>
+                        <p class="question">Introduce unos pequeños datos para que podamos enviarte las respuestas: </p>
+                        <br>
+                        <div>
+                            <label for="nombre" class="question">Nombre: </label>
+                            <input type="text" id="nombre" name="nombreusuario">
+                        </div>
+                        <br>
+                        <div>
+                            <label for="correo" class="question">Correo electrónico: </label>
+                            <input type="email" id="correo" name="correousuario">
+                        </div>
+                        <br>
+                        <div>
+                            <input type="checkbox" id="terminos" name="terminos" value="yes" required>
+                            <label for="terminos" class="question">Acepto que este formulario sea enviado y corregido por el creador de la página</label>
+                        </div>
+                    </div>
+                    <br>
+                    <hr style="border: 1px solid;">
+                    <br>
+                    <div id="part3">
+                        <h4 class="title2" style="margin-top: 0;">Comprobación</h4>
+                        <button type="button" onclick="revise()">Comprobar respuestas</button>
+                        <br>
+                        <div class="paragraphsimple" style="padding-top: 20px;">Tu puntuación es:</div>
+                        <div id="points"></div>
+                    </div>
+                </form>
+            </article>
+        </section>
+    </main>
+    <nav class="navegation">
+        <h3 class="title2">Navegación</h4>
+            <ol>
+                <li><a href="#part1">Preguntas</a></li>
+                <li><a href="#part2">Datos</a></li>
+                <li><a href="#part3">Comprobación</a></li>
+            </ol>
+    </nav>
+    <div class="footerseparator"></div>
+    <footer>
+        <nav>
+            <h3 class="title2">Bibliografía</h3>
+            <div>
+                Todas las imágenes se han extraído de la página Wikimedia Commons.
+            </div>
+            <h3 class="title2">Enlaces externos</h3>
+            <div>
+                <a href="https://es.wikipedia.org/wiki/Historia_de_Jap%C3%B3n" target="_blank" rel="noopener noreferrer">Historia de Japón (Wikipedia)</a><br>
+                <a href="https://es.wikipedia.org/wiki/Per%C3%ADodo_Edo" target="_blank" rel="noopener noreferrer">Periodo Edo (Wikipedia)</a><br>
+                <a href="https://es.wikipedia.org/wiki/Anexo:Per%C3%ADodos_de_Jap%C3%B3n" target="_blank" rel="noopener noreferrer">Cronología de Japón (Wikipedia)</a><br>
+            </div>
+            <h3 class="title2">Enlaces internos</h3>
+            <div>
+                <a href="index.html">Historia de Japón: Introducción</a><br>
+                <a href="index2.html">Historia cronológica de Japón</a><br>
+            </div>
+            <div>
+                <p>Envía un mail con tus dudas a: <a href="mailto:diego.marnie@educa.jcyl.es">diego.marnie@educa.jcyl.es</a></p>
+            </div>
+        </nav>
+    </footer>
+</body>
+
+</html>
