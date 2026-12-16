@@ -1,10 +1,10 @@
 @font-face {
     font-family: "ShipporiMincho";
-    src: url(media/fonts/ShipporiMincho-Bold.ttf) format('truetype');
+    src: url(fonts/ShipporiMincho-Bold.ttf) format('truetype');
 }
 @font-face {
     font-family: SpaceMono;
-    src: url(media/fonts/SpaceMono-Regular.ttf) format('truetype');
+    src: url(fonts/SpaceMono-Regular.ttf) format('truetype');
 }
 
 body {
@@ -12,7 +12,7 @@ body {
     font-family: "SpaceMono";
     margin: 0;
     font-size: 16px;
-    background-image: url(media/wave.jpg);
+    background-image: url(wave.jpg);
     background-size: 100%;
     background-attachment: fixed;
     background-position: bottom;
