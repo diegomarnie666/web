@@ -1,10 +1,10 @@
 @font-face {
     font-family: "ShipporiMincho";
-    src: url(fonts/ShipporiMincho-Bold.ttf) format('truetype');
+    src: url(ShipporiMincho-Bold.ttf) format('truetype');
 }
 @font-face {
     font-family: SpaceMono;
-    src: url(fonts/SpaceMono-Regular.ttf) format('truetype');
+    src: url(SpaceMono-Regular.ttf) format('truetype');
 }
 
 body {
